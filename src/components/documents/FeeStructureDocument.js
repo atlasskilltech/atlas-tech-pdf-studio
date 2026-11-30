@@ -14,6 +14,7 @@
 import Sheet from '@/components/pdf/Sheet';
 import DocumentTitle from '@/components/pdf/DocumentTitle';
 import FeeTable, { FeeTableGroup } from '@/components/pdf/FeeTable';
+import InternationalFeeTable from '@/components/pdf/InternationalFeeTable';
 import Notes from '@/components/pdf/Notes';
 import TermsList from '@/components/pdf/TermsList';
 import { SCHOOLS, schoolTheme } from '@/lib/brand';
@@ -39,6 +40,10 @@ export default function feeStructureSheets(doc, unit) {
           </FeeTableGroup>
 
           <Notes notes={doc.notes} />
+
+          {doc.international ? (
+            <InternationalFeeTable {...doc.international} />
+          ) : null}
 
           <TermsList heading={doc.termsHeading} terms={doc.terms} />
         </>

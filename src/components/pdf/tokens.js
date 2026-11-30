@@ -43,6 +43,14 @@ export const TOTAL_LABEL = `${DISPLAY} min-w-0 flex-auto font-bold text-[calc(3.
 export const TOTAL_AMOUNT = `${DISPLAY} ${TABULAR} flex-none min-w-[calc(34*var(--u))] pl-[calc(6*var(--u))] text-right font-bold text-[calc(4.4*var(--u))] leading-[1.1] tracking-[0.012em] text-[var(--deep)]`;
 export const SOLO_AMOUNT = `${DISPLAY} ${TABULAR} flex-none min-w-[calc(34*var(--u))] pl-[calc(6*var(--u))] text-right font-bold text-[calc(5.4*var(--u))] leading-[1.1] tracking-[0.012em] text-[var(--deep)]`;
 
+/* A two-column comparison inside a fee card (the international-students
+   band: SAARC beside Non-SAARC). The two cells sit side by side rather
+   than label-left/amount-right, so each reads left-aligned - but the
+   sizes are the fee card's own: the sub-label matches TOTAL_LABEL and
+   the figure matches TOTAL_AMOUNT, so no new size is introduced. */
+export const COMPARE_LABEL = `${DISPLAY} font-bold text-[calc(3.5*var(--u))] leading-[1.3] text-[var(--ink)]`;
+export const COMPARE_AMOUNT = `${DISPLAY} ${TABULAR} font-bold text-[calc(4.4*var(--u))] leading-[1.1] tracking-[0.012em] text-[var(--ink)]`;
+
 /* ---------------------------------------------------------------------
    Notes, section headings and terms
    --------------------------------------------------------------------- */
