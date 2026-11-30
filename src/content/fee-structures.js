@@ -118,6 +118,94 @@ export const FEE_STRUCTURES = [
     ],
   },
 
+  /* --------------------- B.Des (ISDI) - SAARC Nations --------------------- */
+  {
+    id: 'bdes-saarc',
+    file: 'isdi-bdes-saarc-fee-structure-2027-28.pdf',
+    school: 'isdi',
+    cardName: 'ISDI Undergraduate Degree',
+    cardScope: 'B.Des (SAARC Nations)',
+    level: 'Undergraduate Degree',
+    docTitle: 'Bachelor of Design (B.Des)',
+    title: [{ main: 'Bachelor of Design', abbr: '(B.Des)' }],
+    subtitle: 'Undergraduate Degree Program 2027-2031',
+    blocks: [
+      { head: 'Application Fees (Non Refundable)', headAmount: '3500' },
+      {
+        head: `Total One -${NBSP} Time Fee payable at the Time of Enrolment`,
+        rows: [{ label: 'Registration & Admissions Fee', amount: '50,000' }],
+      },
+      {
+        head: 'TUITION FEES - FIRST ACADEMIC YEAR : 2027-2028',
+        rows: [
+          { label: 'SEMESTER I', amount: '3,67,500' },
+          { label: 'SEMESTER II', amount: '3,67,500' },
+          { label: 'Total First Year Fee', amount: '7,35,000', total: true },
+        ],
+      },
+      {
+        head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
+        rows: [{ label: 'SAARC Nations', amount: '882,000/-' }],
+      },
+    ],
+    notes: [NOTE_ANNUAL_INCREASE],
+    termsHeading: TERMS_HEADING,
+    terms: [
+      'Payments of all fees is via an online payment link available on our website on the admissions application page or offer later. It is payable as per the instructions given in the offer letter.',
+      'Application fee is non-refundable.',
+      "Registration & Admission fee is a one-time fee that is payable at the time of enrollment. Refund of Registration & Admission fee will be governed by the University's Fee Refund Policy. (Click Here)",
+      'Interest-free Refundable Security Deposit is payable as per university refund Policy.',
+      'The Semester-Wise Tuition Fee is payable at the beginning of every semester as per the notified date. The first-semester tuition fee has to be paid as per the instructions given in the offer letter.',
+      'There will be a nominal increase of 5% of Tuition Fee every year.',
+      'Cost of materials used by students throughout the program is not included in the Tuition Fee.',
+      'Students can apply for refund with an application of admission withdrawal . All refunds will be considered and UGC and in accordance with the University Grants Commission (UGC) Notification on "Refund of Fees and Non-Retention of Original Certificates", which was published on the UGC website on 2nd November 2018. To understand the ATLAS Fee Refund Policy Please click here.',
+    ],
+  },
+
+  /* ------------------- B.Des (ISDI) - Non-SAARC Nations ------------------- */
+  {
+    id: 'bdes-non-saarc',
+    file: 'isdi-bdes-non-saarc-fee-structure-2027-28.pdf',
+    school: 'isdi',
+    cardName: 'ISDI Undergraduate Degree',
+    cardScope: 'B.Des (Non-SAARC Nations)',
+    level: 'Undergraduate Degree',
+    docTitle: 'Bachelor of Design (B.Des)',
+    title: [{ main: 'Bachelor of Design', abbr: '(B.Des)' }],
+    subtitle: 'Undergraduate Degree Program 2027-2031',
+    blocks: [
+      { head: 'Application Fees (Non Refundable)', headAmount: '3500' },
+      {
+        head: `Total One -${NBSP} Time Fee payable at the Time of Enrolment`,
+        rows: [{ label: 'Registration & Admissions Fee', amount: '50,000' }],
+      },
+      {
+        head: 'TUITION FEES - FIRST ACADEMIC YEAR : 2027-2028',
+        rows: [
+          { label: 'SEMESTER I', amount: '3,67,500' },
+          { label: 'SEMESTER II', amount: '3,67,500' },
+          { label: 'Total First Year Fee', amount: '7,35,000', total: true },
+        ],
+      },
+      {
+        head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
+        rows: [{ label: 'Non - SAARC Nations', amount: '1,249,500/-' }],
+      },
+    ],
+    notes: [NOTE_ANNUAL_INCREASE],
+    termsHeading: TERMS_HEADING,
+    terms: [
+      'Payments of all fees is via an online payment link available on our website on the admissions application page or offer later. It is payable as per the instructions given in the offer letter.',
+      'Application fee is non-refundable.',
+      "Registration & Admission fee is a one-time fee that is payable at the time of enrollment. Refund of Registration & Admission fee will be governed by the University's Fee Refund Policy. (Click Here)",
+      'Interest-free Refundable Security Deposit is payable as per university refund Policy.',
+      'The Semester-Wise Tuition Fee is payable at the beginning of every semester as per the notified date. The first-semester tuition fee has to be paid as per the instructions given in the offer letter.',
+      'There will be a nominal increase of 5% of Tuition Fee every year.',
+      'Cost of materials used by students throughout the program is not included in the Tuition Fee.',
+      'Students can apply for refund with an application of admission withdrawal . All refunds will be considered and UGC and in accordance with the University Grants Commission (UGC) Notification on "Refund of Fees and Non-Retention of Original Certificates", which was published on the UGC website on 2nd November 2018. To understand the ATLAS Fee Refund Policy Please click here.',
+    ],
+  },
+
   /* ------------- ISDI Undergraduate Degree - B.Tech (ISDI lockup) ------------- */
   {
     id: 'isdi-btech',
