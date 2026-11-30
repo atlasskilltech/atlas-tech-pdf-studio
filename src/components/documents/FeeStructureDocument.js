@@ -42,7 +42,12 @@ export default function feeStructureSheets(doc, unit) {
           <Notes notes={doc.notes} />
 
           {doc.international ? (
-            <InternationalFeeTable {...doc.international} />
+            <>
+              <InternationalFeeTable {...doc.international} />
+              {doc.international.note ? (
+                <Notes notes={[doc.international.note]} />
+              ) : null}
+            </>
           ) : null}
 
           <TermsList heading={doc.termsHeading} terms={doc.terms} />

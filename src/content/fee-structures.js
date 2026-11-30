@@ -111,10 +111,11 @@ export const FEE_STRUCTURES = [
         { label: 'SAARC Nations', amount: '8,82,000 INR' },
         { label: 'Non - SAARC Nations', amount: '12,49,500 INR' },
       ],
+      note: NOTE_ANNUAL_INCREASE,
     },
     termsHeading: TERMS_HEADING,
     terms: [
-      'Payments of all fees is via an online payment link available on our website on the admissions application page or offer later. It is payable as per the instructions given in the offer letter.',
+      'Payments of all fees is via an online payment link available on our website on the admissions application page or offer letter. It is payable as per the instructions given in the offer letter.',
       'Application fee is non-refundable.',
       "Registration & Admission fee is a one-time fee that is payable at the time of enrollment. Refund of Registration & Admission fee will be governed by the University's Fee Refund Policy. (Click Here)",
       'Interest-free Refundable Security Deposit is payable as per university refund Policy.',
