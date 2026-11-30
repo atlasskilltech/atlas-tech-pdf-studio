@@ -110,7 +110,7 @@ export const FEE_STRUCTURES = [
       columns: [
         {
           label: 'SAARC Nations',
-          sub: '(Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, and Sri Lanka)',
+          sub: '(Afghanistan, Bangladesh, Bhutan, Maldives, Nepal, Pakistan, and Sri Lanka)',
           amount: '8,82,000 INR',
         },
         { label: 'Non - SAARC Nations', amount: '12,49,500 INR' },
