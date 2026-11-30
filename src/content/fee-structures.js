@@ -108,8 +108,8 @@ export const FEE_STRUCTURES = [
     international: {
       head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
       columns: [
-        { label: 'SAARC Nations', amount: '882,000/-' },
-        { label: 'Non - SAARC Nations', amount: '1,249,500/-' },
+        { label: 'SAARC Nations', amount: '8,82,000 INR' },
+        { label: 'Non - SAARC Nations', amount: '12,49,500 INR' },
       ],
     },
     termsHeading: TERMS_HEADING,
