@@ -49,6 +49,11 @@ export const SOLO_AMOUNT = `${DISPLAY} ${TABULAR} flex-none min-w-[calc(34*var(-
    sizes are the fee card's own: the sub-label matches TOTAL_LABEL and
    the figure matches TOTAL_AMOUNT, so no new size is introduced. */
 export const COMPARE_LABEL = `${DISPLAY} font-bold text-[calc(3.5*var(--u))] leading-[1.3] text-[var(--ink)]`;
+/* The parenthetical that can sit under a compare label - the SAARC
+   country list. The body face at the footnote size (same as NOTE), so
+   it reads as a quiet caption, not a second heading, and no new size is
+   introduced. */
+export const COMPARE_SUB = `${TEXT} mt-[calc(0.8*var(--u))] text-[calc(3.05*var(--u))] leading-[1.4] tracking-[0.004em] text-[var(--ink-soft)]`;
 export const COMPARE_AMOUNT = `${DISPLAY} ${TABULAR} font-bold text-[calc(4.4*var(--u))] leading-[1.1] tracking-[0.012em] text-[var(--ink)]`;
 
 /* ---------------------------------------------------------------------

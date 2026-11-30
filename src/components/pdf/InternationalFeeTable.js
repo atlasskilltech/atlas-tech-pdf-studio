@@ -9,11 +9,21 @@
    - two equal columns, each a sub-label band over a figure band, with
    the card's white showing through as the gutter between them.
 
+   The bands are laid out as one flat grid (labels on the first row,
+   figures on the second) so a column with a longer label - the SAARC
+   country list - sets the height for both, and the two figure bands
+   stay level with each other.
+
    It carries no school colour: the brand bar is --deep and the two
    bands are the sheet theme's --t10 and --t06, so one component serves
    every school, like every other table here.
    ===================================================================== */
-import { COMPARE_AMOUNT, COMPARE_LABEL, TABLE_HEAD_LABEL } from './tokens';
+import {
+  COMPARE_AMOUNT,
+  COMPARE_LABEL,
+  COMPARE_SUB,
+  TABLE_HEAD_LABEL,
+} from './tokens';
 
 /** The gutter between and below the bands, where the card's white shows. */
 const GUTTER = 'gap-[calc(1.1*var(--u))]';
@@ -28,13 +38,14 @@ export default function InternationalFeeTable({ head, columns = [] }) {
 
       <div className={`mt-[calc(1.1*var(--u))] grid grid-cols-2 ${GUTTER}`}>
         {columns.map((col, i) => (
-          <div key={i} className={`flex flex-col ${GUTTER}`}>
-            <div className={`${CELL} bg-[var(--t10)] py-[calc(2.6*var(--u))]`}>
-              <span className={COMPARE_LABEL}>{col.label}</span>
-            </div>
-            <div className={`${CELL} bg-[var(--t06)] py-[calc(3*var(--u))]`}>
-              <span className={COMPARE_AMOUNT}>{col.amount}</span>
-            </div>
+          <div key={`l${i}`} className={`${CELL} bg-[var(--t10)] py-[calc(2.6*var(--u))]`}>
+            <div className={COMPARE_LABEL}>{col.label}</div>
+            {col.sub ? <div className={COMPARE_SUB}>{col.sub}</div> : null}
+          </div>
+        ))}
+        {columns.map((col, i) => (
+          <div key={`v${i}`} className={`${CELL} bg-[var(--t06)] py-[calc(3*var(--u))]`}>
+            <span className={COMPARE_AMOUNT}>{col.amount}</span>
           </div>
         ))}
       </div>

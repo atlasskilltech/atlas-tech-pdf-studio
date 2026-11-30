@@ -108,7 +108,11 @@ export const FEE_STRUCTURES = [
     international: {
       head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
       columns: [
-        { label: 'SAARC Nations', amount: '8,82,000 INR' },
+        {
+          label: 'SAARC Nations',
+          sub: '(Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, and Sri Lanka)',
+          amount: '8,82,000 INR',
+        },
         { label: 'Non - SAARC Nations', amount: '12,49,500 INR' },
       ],
       note: NOTE_ANNUAL_INCREASE,
