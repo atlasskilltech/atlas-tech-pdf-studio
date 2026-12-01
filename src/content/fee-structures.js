@@ -316,6 +316,18 @@ export const FEE_STRUCTURES = [
       { head: 'ANNUAL TUITION FEE', rows: [{ label: 'YEAR I', amount: '5,25,000' }] },
     ],
     notes: [NOTE_ANNUAL_INCREASE],
+    international: {
+      head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
+      columns: [
+        {
+          label: 'SAARC Nations',
+          sub: '(Afghanistan, Bangladesh, Bhutan, Maldives, Nepal, Pakistan, and Sri Lanka)',
+          amount: '6,30,000 INR',
+        },
+        { label: 'Non - SAARC Nations', amount: '8,92,500 INR' },
+      ],
+      note: NOTE_ANNUAL_INCREASE,
+    },
     termsHeading: TERMS_HEADING,
     terms: TERMS_LAW,
   },
