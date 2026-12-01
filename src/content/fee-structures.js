@@ -202,6 +202,19 @@ export const FEE_STRUCTURES = [
     ],
     // "incease" is the spelling in the approved source document.
     notes: ['* These fees are subject to an annual incease'],
+    international: {
+      head: 'TUITION FEES FOR INTERNATIONAL STUDENTS',
+      columns: [
+        {
+          label: 'SAARC Nations',
+          sub: '(Afghanistan, Bangladesh, Bhutan, Maldives, Nepal, Pakistan, and Sri Lanka)',
+          amount: '6,30,000 INR',
+        },
+        { label: 'Non - SAARC Nations', amount: '8,92,500 INR' },
+      ],
+      // Matches this document's own note, "incease" spelling included.
+      note: '* These fees are subject to an annual incease',
+    },
     termsHeading: TERMS_HEADING,
     terms: [
       'Payments of all fees is via, an online payment link available on our website on the admissions application page. It is payable as per the instructions given in the offer letter.',
